@@ -1,0 +1,135 @@
+2025-09-01 14:06:24,343 - SerperClient - INFO - log_info:97 - Searching (Serper) for: US stock market news past hour
+2025-09-01 14:06:25,033 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:06:29,050 - SerperClient - INFO - log_info:97 - Searching (Serper) for: US stock market news past hour
+2025-09-01 14:06:29,753 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:06:33,767 - SerperClient - INFO - log_info:97 - Searching (Serper) for: US stock market news past hour
+2025-09-01 14:06:34,834 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:06:34,835 - SerperClient - WARNING - log_warning:101 - Failed to search for 'US stock market news past hour': RetryError[<Future at 0x2352715dd50 state=finished raised HTTPError>]
+2025-09-01 14:06:34,836 - SerperClient - INFO - log_info:97 - Searching (Serper) for: S&P 500 NASDAQ DOW market update past hour
+2025-09-01 14:06:35,437 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:06:39,445 - SerperClient - INFO - log_info:97 - Searching (Serper) for: S&P 500 NASDAQ DOW market update past hour
+2025-09-01 14:06:40,128 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:06:44,145 - SerperClient - INFO - log_info:97 - Searching (Serper) for: S&P 500 NASDAQ DOW market update past hour
+2025-09-01 14:06:44,806 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:06:44,806 - SerperClient - WARNING - log_warning:101 - Failed to search for 'S&P 500 NASDAQ DOW market update past hour': RetryError[<Future at 0x2352715e560 state=finished raised HTTPError>]
+2025-09-01 14:06:44,807 - SerperClient - INFO - log_info:97 - Searching (Serper) for: Federal Reserve news monetary policy past hour
+2025-09-01 14:06:45,421 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:06:49,439 - SerperClient - INFO - log_info:97 - Searching (Serper) for: Federal Reserve news monetary policy past hour
+2025-09-01 14:06:50,125 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:06:54,153 - SerperClient - INFO - log_info:97 - Searching (Serper) for: Federal Reserve news monetary policy past hour
+2025-09-01 14:06:54,829 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:06:54,830 - SerperClient - WARNING - log_warning:101 - Failed to search for 'Federal Reserve news monetary policy past hour': RetryError[<Future at 0x2352715ed70 state=finished raised HTTPError>]
+2025-09-01 14:06:54,831 - SerperClient - INFO - log_info:97 - Searching (Serper) for: earnings reports stock market past hour
+2025-09-01 14:06:55,430 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:06:59,439 - SerperClient - INFO - log_info:97 - Searching (Serper) for: earnings reports stock market past hour
+2025-09-01 14:06:59,635 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:07:03,651 - SerperClient - INFO - log_info:97 - Searching (Serper) for: earnings reports stock market past hour
+2025-09-01 14:07:03,933 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:07:03,940 - SerperClient - WARNING - log_warning:101 - Failed to search for 'earnings reports stock market past hour': RetryError[<Future at 0x2352715e950 state=finished raised HTTPError>]
+2025-09-01 14:07:03,942 - SerperClient - INFO - log_info:97 - Searching (Serper) for: economic indicators inflation jobs past hour
+2025-09-01 14:07:04,154 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:07:08,180 - SerperClient - INFO - log_info:97 - Searching (Serper) for: economic indicators inflation jobs past hour
+2025-09-01 14:07:08,856 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:07:12,859 - SerperClient - INFO - log_info:97 - Searching (Serper) for: economic indicators inflation jobs past hour
+2025-09-01 14:07:13,458 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:07:13,459 - SerperClient - WARNING - log_warning:101 - Failed to search for 'economic indicators inflation jobs past hour': RetryError[<Future at 0x2352715e350 state=finished raised HTTPError>]
+2025-09-01 14:11:53,494 - SerperClient - INFO - log_info:97 - Searching (Serper) for: US stock market news past hour
+2025-09-01 14:11:54,346 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:11:58,371 - SerperClient - INFO - log_info:97 - Searching (Serper) for: US stock market news past hour
+2025-09-01 14:11:59,080 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:12:03,123 - SerperClient - INFO - log_info:97 - Searching (Serper) for: US stock market news past hour
+2025-09-01 14:12:03,882 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:12:03,882 - SerperClient - WARNING - log_warning:101 - Failed to search for 'US stock market news past hour': RetryError[<Future at 0x18fb286dd50 state=finished raised HTTPError>]
+2025-09-01 14:12:03,883 - SerperClient - INFO - log_info:97 - Searching (Serper) for: S&P 500 NASDAQ DOW market update past hour
+2025-09-01 14:12:04,557 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:12:08,579 - SerperClient - INFO - log_info:97 - Searching (Serper) for: S&P 500 NASDAQ DOW market update past hour
+2025-09-01 14:12:08,835 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:12:12,851 - SerperClient - INFO - log_info:97 - Searching (Serper) for: S&P 500 NASDAQ DOW market update past hour
+2025-09-01 14:12:13,529 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:12:13,530 - SerperClient - WARNING - log_warning:101 - Failed to search for 'S&P 500 NASDAQ DOW market update past hour': RetryError[<Future at 0x18fb286e560 state=finished raised HTTPError>]
+2025-09-01 14:12:13,531 - SerperClient - INFO - log_info:97 - Searching (Serper) for: Federal Reserve news monetary policy past hour
+2025-09-01 14:12:14,161 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:12:18,165 - SerperClient - INFO - log_info:97 - Searching (Serper) for: Federal Reserve news monetary policy past hour
+2025-09-01 14:12:18,382 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:12:22,400 - SerperClient - INFO - log_info:97 - Searching (Serper) for: Federal Reserve news monetary policy past hour
+2025-09-01 14:12:22,647 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:12:22,648 - SerperClient - WARNING - log_warning:101 - Failed to search for 'Federal Reserve news monetary policy past hour': RetryError[<Future at 0x18fb286ed70 state=finished raised HTTPError>]
+2025-09-01 14:12:22,649 - SerperClient - INFO - log_info:97 - Searching (Serper) for: earnings reports stock market past hour
+2025-09-01 14:12:22,882 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:12:26,891 - SerperClient - INFO - log_info:97 - Searching (Serper) for: earnings reports stock market past hour
+2025-09-01 14:12:27,564 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:12:31,577 - SerperClient - INFO - log_info:97 - Searching (Serper) for: earnings reports stock market past hour
+2025-09-01 14:12:32,285 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:12:32,287 - SerperClient - WARNING - log_warning:101 - Failed to search for 'earnings reports stock market past hour': RetryError[<Future at 0x18fb286ea40 state=finished raised HTTPError>]
+2025-09-01 14:12:32,287 - SerperClient - INFO - log_info:97 - Searching (Serper) for: economic indicators inflation jobs past hour
+2025-09-01 14:12:32,895 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:12:36,914 - SerperClient - INFO - log_info:97 - Searching (Serper) for: economic indicators inflation jobs past hour
+2025-09-01 14:12:37,256 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:12:41,263 - SerperClient - INFO - log_info:97 - Searching (Serper) for: economic indicators inflation jobs past hour
+2025-09-01 14:12:41,929 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:12:41,934 - SerperClient - WARNING - log_warning:101 - Failed to search for 'economic indicators inflation jobs past hour': RetryError[<Future at 0x18fb286dc90 state=finished raised HTTPError>]
+2025-09-01 14:19:22,972 - SerperClient - INFO - log_info:97 - Searching (Serper) for: US stock market news past hour
+2025-09-01 14:19:23,616 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:19:27,637 - SerperClient - INFO - log_info:97 - Searching (Serper) for: US stock market news past hour
+2025-09-01 14:19:28,456 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:19:32,469 - SerperClient - INFO - log_info:97 - Searching (Serper) for: US stock market news past hour
+2025-09-01 14:19:33,138 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:19:33,138 - SerperClient - WARNING - log_warning:101 - Failed to search for 'US stock market news past hour': RetryError[<Future at 0x12c1b039c00 state=finished raised HTTPError>]
+2025-09-01 14:19:33,139 - SerperClient - INFO - log_info:97 - Searching (Serper) for: S&P 500 NASDAQ DOW market update past hour
+2025-09-01 14:19:33,348 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:19:37,364 - SerperClient - INFO - log_info:97 - Searching (Serper) for: S&P 500 NASDAQ DOW market update past hour
+2025-09-01 14:19:37,632 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:19:41,657 - SerperClient - INFO - log_info:97 - Searching (Serper) for: S&P 500 NASDAQ DOW market update past hour
+2025-09-01 14:19:42,575 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:19:42,575 - SerperClient - WARNING - log_warning:101 - Failed to search for 'S&P 500 NASDAQ DOW market update past hour': RetryError[<Future at 0x12c1b03a410 state=finished raised HTTPError>]
+2025-09-01 14:19:42,576 - SerperClient - INFO - log_info:97 - Searching (Serper) for: Federal Reserve news monetary policy past hour
+2025-09-01 14:19:43,213 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:19:47,230 - SerperClient - INFO - log_info:97 - Searching (Serper) for: Federal Reserve news monetary policy past hour
+2025-09-01 14:19:47,832 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:19:51,851 - SerperClient - INFO - log_info:97 - Searching (Serper) for: Federal Reserve news monetary policy past hour
+2025-09-01 14:19:52,111 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:19:52,112 - SerperClient - WARNING - log_warning:101 - Failed to search for 'Federal Reserve news monetary policy past hour': RetryError[<Future at 0x12c1b03ac20 state=finished raised HTTPError>]
+2025-09-01 14:19:52,113 - SerperClient - INFO - log_info:97 - Searching (Serper) for: earnings reports stock market past hour
+2025-09-01 14:19:52,757 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:19:56,773 - SerperClient - INFO - log_info:97 - Searching (Serper) for: earnings reports stock market past hour
+2025-09-01 14:19:56,968 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:20:00,973 - SerperClient - INFO - log_info:97 - Searching (Serper) for: earnings reports stock market past hour
+2025-09-01 14:20:01,609 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:20:01,618 - SerperClient - WARNING - log_warning:101 - Failed to search for 'earnings reports stock market past hour': RetryError[<Future at 0x12c1b03a800 state=finished raised HTTPError>]
+2025-09-01 14:20:01,620 - SerperClient - INFO - log_info:97 - Searching (Serper) for: economic indicators inflation jobs past hour
+2025-09-01 14:20:01,872 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:20:05,889 - SerperClient - INFO - log_info:97 - Searching (Serper) for: economic indicators inflation jobs past hour
+2025-09-01 14:20:06,513 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:20:10,521 - SerperClient - INFO - log_info:97 - Searching (Serper) for: economic indicators inflation jobs past hour
+2025-09-01 14:20:10,757 - SerperClient - ERROR - log_error:105 - Serper API request failed: 403 Client Error: Forbidden for url: https://google.serper.dev/news
+2025-09-01 14:20:10,762 - SerperClient - WARNING - log_warning:101 - Failed to search for 'economic indicators inflation jobs past hour': RetryError[<Future at 0x12c1b03a200 state=finished raised HTTPError>]
+2025-09-01 14:22:55,375 - SerperClient - INFO - log_info:97 - Searching (Serper) for: US stock market news past hour
+2025-09-01 14:22:56,727 - SerperClient - INFO - log_info:97 - Found 10 serper results for query: US stock market news past hour
+2025-09-01 14:22:56,739 - SerperClient - INFO - log_info:97 - Searching (Serper) for: S&P 500 NASDAQ DOW market update past hour
+2025-09-01 14:23:00,674 - SerperClient - INFO - log_info:97 - Found 10 serper results for query: S&P 500 NASDAQ DOW market update past hour
+2025-09-01 14:23:00,685 - SerperClient - INFO - log_info:97 - Searching (Serper) for: Federal Reserve news monetary policy past hour
+2025-09-01 14:23:02,199 - SerperClient - INFO - log_info:97 - Found 10 serper results for query: Federal Reserve news monetary policy past hour
+2025-09-01 14:23:02,203 - SerperClient - INFO - log_info:97 - Searching (Serper) for: earnings reports stock market past hour
+2025-09-01 14:23:03,867 - SerperClient - INFO - log_info:97 - Found 10 serper results for query: earnings reports stock market past hour
+2025-09-01 14:23:03,870 - SerperClient - INFO - log_info:97 - Searching (Serper) for: economic indicators inflation jobs past hour
+2025-09-01 14:23:05,184 - SerperClient - INFO - log_info:97 - Found 10 serper results for query: economic indicators inflation jobs past hour
+2025-09-01 15:15:26,292 - SerperClient - INFO - log_info:97 - Searching (Serper) for: US stock market news past hour
+2025-09-01 15:15:28,528 - SerperClient - INFO - log_info:97 - Found 10 serper results for query: US stock market news past hour
+2025-09-01 15:15:28,534 - SerperClient - INFO - log_info:97 - Searching (Serper) for: S&P 500 NASDAQ DOW market update past hour
+2025-09-01 15:15:29,880 - SerperClient - INFO - log_info:97 - Found 10 serper results for query: S&P 500 NASDAQ DOW market update past hour
+2025-09-01 15:15:29,883 - SerperClient - INFO - log_info:97 - Searching (Serper) for: Federal Reserve news monetary policy past hour
+2025-09-01 15:15:31,152 - SerperClient - INFO - log_info:97 - Found 10 serper results for query: Federal Reserve news monetary policy past hour
+2025-09-01 15:15:31,155 - SerperClient - INFO - log_info:97 - Searching (Serper) for: earnings reports stock market past hour
+2025-09-01 15:15:32,682 - SerperClient - INFO - log_info:97 - Found 10 serper results for query: earnings reports stock market past hour
+2025-09-01 15:15:32,686 - SerperClient - INFO - log_info:97 - Searching (Serper) for: economic indicators inflation jobs past hour
+2025-09-01 15:15:34,808 - SerperClient - INFO - log_info:97 - Found 10 serper results for query: economic indicators inflation jobs past hour
+2025-09-01 15:31:54,044 - SerperClient - INFO - log_info:97 - Searching (Serper) for: US stock market news past hour
+2025-09-01 15:31:55,766 - SerperClient - INFO - log_info:97 - Found 10 serper results for query: US stock market news past hour
+2025-09-01 15:31:55,767 - SerperClient - INFO - log_info:97 - Searching (Serper) for: S&P 500 NASDAQ DOW market update past hour
+2025-09-01 15:31:57,536 - SerperClient - INFO - log_info:97 - Found 10 serper results for query: S&P 500 NASDAQ DOW market update past hour
+2025-09-01 15:31:57,543 - SerperClient - INFO - log_info:97 - Searching (Serper) for: Federal Reserve news monetary policy past hour
+2025-09-01 15:31:59,000 - SerperClient - INFO - log_info:97 - Found 10 serper results for query: Federal Reserve news monetary policy past hour
+2025-09-01 15:31:59,005 - SerperClient - INFO - log_info:97 - Searching (Serper) for: earnings reports stock market past hour
+2025-09-01 15:32:00,646 - SerperClient - INFO - log_info:97 - Found 10 serper results for query: earnings reports stock market past hour
+2025-09-01 15:32:00,649 - SerperClient - INFO - log_info:97 - Searching (Serper) for: economic indicators inflation jobs past hour
+2025-09-01 15:32:01,915 - SerperClient - INFO - log_info:97 - Found 10 serper results for query: economic indicators inflation jobs past hour

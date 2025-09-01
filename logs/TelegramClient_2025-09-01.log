@@ -1,0 +1,60 @@
+2025-09-01 13:15:29,795 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:15:34,417 - TelegramClient - ERROR - log_error:105 - Telegram error: Can't parse entities: unsupported start tag "div" at byte offset 0
+2025-09-01 13:15:36,456 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:15:36,459 - TelegramClient - ERROR - log_error:105 - Telegram error: Unknown error in HTTP implementation: RuntimeError('Event loop is closed')
+2025-09-01 13:15:38,508 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:15:39,004 - TelegramClient - ERROR - log_error:105 - Telegram error: Can't parse entities: unsupported start tag "div" at byte offset 0
+2025-09-01 13:15:41,022 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:15:41,024 - TelegramClient - ERROR - log_error:105 - Telegram error: Unknown error in HTTP implementation: RuntimeError('Event loop is closed')
+2025-09-01 13:15:43,039 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:15:43,736 - TelegramClient - ERROR - log_error:105 - Telegram error: Forbidden: bot is not a member of the channel chat
+2025-09-01 13:18:25,654 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:18:26,211 - TelegramClient - ERROR - log_error:105 - Telegram error: Forbidden: bot is not a member of the channel chat
+2025-09-01 13:18:28,226 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:18:28,229 - TelegramClient - ERROR - log_error:105 - Telegram error: Unknown error in HTTP implementation: RuntimeError('Event loop is closed')
+2025-09-01 13:18:30,252 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:18:30,776 - TelegramClient - ERROR - log_error:105 - Telegram error: Forbidden: bot is not a member of the channel chat
+2025-09-01 13:18:32,790 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:18:32,792 - TelegramClient - ERROR - log_error:105 - Telegram error: Unknown error in HTTP implementation: RuntimeError('Event loop is closed')
+2025-09-01 13:18:34,801 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:18:35,307 - TelegramClient - ERROR - log_error:105 - Telegram error: Forbidden: bot is not a member of the channel chat
+2025-09-01 13:21:15,569 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:21:16,199 - TelegramClient - ERROR - log_error:105 - Telegram error: Forbidden: bot is not a member of the channel chat
+2025-09-01 13:21:18,365 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:21:19,211 - TelegramClient - ERROR - log_error:105 - Telegram error: Forbidden: bot is not a member of the channel chat
+2025-09-01 13:21:21,232 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:21:21,832 - TelegramClient - ERROR - log_error:105 - Telegram error: Forbidden: bot is not a member of the channel chat
+2025-09-01 13:21:23,847 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:21:24,456 - TelegramClient - ERROR - log_error:105 - Telegram error: Forbidden: bot is not a member of the channel chat
+2025-09-01 13:21:26,477 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:21:27,133 - TelegramClient - ERROR - log_error:105 - Telegram error: Forbidden: bot is not a member of the channel chat
+2025-09-01 13:25:56,884 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:25:57,460 - TelegramClient - ERROR - log_error:105 - Telegram error: Forbidden: bot is not a member of the channel chat
+2025-09-01 13:25:59,473 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:26:00,236 - TelegramClient - ERROR - log_error:105 - Telegram error: Forbidden: bot is not a member of the channel chat
+2025-09-01 13:26:02,248 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:26:02,819 - TelegramClient - ERROR - log_error:105 - Telegram error: Forbidden: bot is not a member of the channel chat
+2025-09-01 13:26:04,836 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:26:05,383 - TelegramClient - ERROR - log_error:105 - Telegram error: Forbidden: bot is not a member of the channel chat
+2025-09-01 13:26:07,394 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:26:07,972 - TelegramClient - ERROR - log_error:105 - Telegram error: Forbidden: bot is not a member of the channel chat
+2025-09-01 13:29:07,719 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:29:08,419 - TelegramClient - ERROR - log_error:105 - Telegram error: Forbidden: bot is not a member of the channel chat
+2025-09-01 13:29:10,432 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:29:11,418 - TelegramClient - ERROR - log_error:105 - Telegram error: Forbidden: bot is not a member of the channel chat
+2025-09-01 13:29:13,433 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:29:14,014 - TelegramClient - ERROR - log_error:105 - Telegram error: Forbidden: bot is not a member of the channel chat
+2025-09-01 13:29:16,020 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:29:16,647 - TelegramClient - ERROR - log_error:105 - Telegram error: Forbidden: bot is not a member of the channel chat
+2025-09-01 13:29:18,664 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:29:19,360 - TelegramClient - ERROR - log_error:105 - Telegram error: Forbidden: bot is not a member of the channel chat
+2025-09-01 13:35:51,450 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:35:52,266 - TelegramClient - INFO - log_info:97 - Message sent successfully
+2025-09-01 13:35:54,285 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:35:55,334 - TelegramClient - INFO - log_info:97 - Message sent successfully
+2025-09-01 13:35:57,340 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:35:58,260 - TelegramClient - INFO - log_info:97 - Message sent successfully
+2025-09-01 13:36:00,274 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:36:01,062 - TelegramClient - INFO - log_info:97 - Message sent successfully
+2025-09-01 13:36:03,071 - TelegramClient - INFO - log_info:97 - Sending message to channel: @market_digest2
+2025-09-01 13:36:03,840 - TelegramClient - INFO - log_info:97 - Message sent successfully

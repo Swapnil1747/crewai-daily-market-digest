@@ -1,0 +1,189 @@
+2025-09-01 11:55:12,812 - DailyMarketDigest - INFO - _validate_environment:60 - Validating environment setup...
+2025-09-01 11:55:12,817 - DailyMarketDigest - INFO - _validate_environment:70 - Environment validation successful
+2025-09-01 11:55:12,818 - DailyMarketDigest - INFO - _initialize_agents:85 - Initializing CrewAI agents...
+2025-09-01 11:55:12,840 - DailyMarketDigest - ERROR - _initialize_agents:99 - Agent initialization failed: 1 validation error for Agent
+tools.0
+  Input should be a valid dictionary or instance of BaseTool [type=model_type, input_value=<bound method SearchAgent... at 0x000001BC94F351B0>>, input_type=method]
+    For further information visit https://errors.pydantic.dev/2.11/v/model_type
+2025-09-01 11:59:25,662 - DailyMarketDigest - INFO - _validate_environment:60 - Validating environment setup...
+2025-09-01 11:59:25,674 - DailyMarketDigest - INFO - _validate_environment:70 - Environment validation successful
+2025-09-01 11:59:25,674 - DailyMarketDigest - INFO - _initialize_agents:85 - Initializing CrewAI agents...
+2025-09-01 11:59:25,709 - DailyMarketDigest - ERROR - _initialize_agents:99 - Agent initialization failed: 1 validation error for Agent
+tools.0
+  Input should be a valid dictionary or instance of BaseTool [type=model_type, input_value=<bound method SummaryAgen... at 0x000001C7761AE200>>, input_type=method]
+    For further information visit https://errors.pydantic.dev/2.11/v/model_type
+2025-09-01 12:01:32,211 - DailyMarketDigest - INFO - _validate_environment:60 - Validating environment setup...
+2025-09-01 12:01:32,213 - DailyMarketDigest - INFO - _validate_environment:70 - Environment validation successful
+2025-09-01 12:01:32,213 - DailyMarketDigest - INFO - _initialize_agents:85 - Initializing CrewAI agents...
+2025-09-01 12:01:32,236 - DailyMarketDigest - ERROR - _initialize_agents:99 - Agent initialization failed: 1 validation error for Agent
+tools.0
+  Input should be a valid dictionary or instance of BaseTool [type=model_type, input_value=<bound method FormattingA... at 0x000002465FF7AA10>>, input_type=method]
+    For further information visit https://errors.pydantic.dev/2.11/v/model_type
+2025-09-01 12:09:52,426 - DailyMarketDigest - INFO - _validate_environment:60 - Validating environment setup...
+2025-09-01 12:09:52,427 - DailyMarketDigest - INFO - _validate_environment:70 - Environment validation successful
+2025-09-01 12:09:52,427 - DailyMarketDigest - INFO - _initialize_agents:85 - Initializing CrewAI agents...
+2025-09-01 12:09:52,443 - DailyMarketDigest - ERROR - _initialize_agents:99 - Agent initialization failed: 1 validation error for Agent
+tools.0
+  Input should be a valid dictionary or instance of BaseTool [type=model_type, input_value=<bound method FormattingA... at 0x000001778578EDD0>>, input_type=method]
+    For further information visit https://errors.pydantic.dev/2.11/v/model_type
+2025-09-01 13:11:07,867 - DailyMarketDigest - INFO - _validate_environment:59 - Validating environment setup...
+2025-09-01 13:11:07,867 - DailyMarketDigest - INFO - _validate_environment:69 - Environment validation successful
+2025-09-01 13:11:07,868 - DailyMarketDigest - INFO - _initialize_agents:84 - Initializing CrewAI agents...
+2025-09-01 13:11:07,877 - DailyMarketDigest - ERROR - _initialize_agents:98 - Agent initialization failed: 1 validation error for Agent
+tools.0
+  Input should be a valid dictionary or instance of BaseTool [type=model_type, input_value=<bound method SearchAgent... at 0x000001F3FFBF6170>>, input_type=method]
+    For further information visit https://errors.pydantic.dev/2.11/v/model_type
+2025-09-01 13:14:12,830 - DailyMarketDigest - INFO - _validate_environment:59 - Validating environment setup...
+2025-09-01 13:14:12,831 - DailyMarketDigest - INFO - _validate_environment:69 - Environment validation successful
+2025-09-01 13:14:12,832 - DailyMarketDigest - INFO - _initialize_agents:84 - Initializing CrewAI agents...
+2025-09-01 13:14:13,013 - DailyMarketDigest - INFO - _initialize_agents:94 - All agents initialized successfully
+2025-09-01 13:14:13,013 - DailyMarketDigest - INFO - execute_workflow:117 - Starting daily market digest workflow
+2025-09-01 13:14:13,014 - DailyMarketDigest - INFO - execute_workflow:120 - Step 1: Executing Search Agent
+2025-09-01 13:15:04,172 - DailyMarketDigest - INFO - execute_workflow:128 - Step 2: Executing Summary Agent
+2025-09-01 13:15:10,111 - DailyMarketDigest - INFO - execute_workflow:136 - Step 3: Executing Formatting Agent
+2025-09-01 13:15:13,370 - DailyMarketDigest - INFO - execute_workflow:144 - Step 4: Executing Translation Agent
+2025-09-01 13:15:29,792 - DailyMarketDigest - INFO - execute_workflow:152 - Step 5: Executing Send Agent
+2025-09-01 13:15:43,738 - DailyMarketDigest - INFO - execute_workflow:169 - Workflow completed successfully in 90.72 seconds
+2025-09-01 13:17:10,689 - DailyMarketDigest - INFO - _validate_environment:59 - Validating environment setup...
+2025-09-01 13:17:10,690 - DailyMarketDigest - INFO - _validate_environment:69 - Environment validation successful
+2025-09-01 13:17:10,695 - DailyMarketDigest - INFO - _initialize_agents:84 - Initializing CrewAI agents...
+2025-09-01 13:17:10,862 - DailyMarketDigest - INFO - _initialize_agents:94 - All agents initialized successfully
+2025-09-01 13:17:10,862 - DailyMarketDigest - INFO - execute_workflow:117 - Starting daily market digest workflow
+2025-09-01 13:17:10,862 - DailyMarketDigest - INFO - execute_workflow:120 - Step 1: Executing Search Agent
+2025-09-01 13:18:02,060 - DailyMarketDigest - INFO - execute_workflow:128 - Step 2: Executing Summary Agent
+2025-09-01 13:18:06,622 - DailyMarketDigest - INFO - execute_workflow:136 - Step 3: Executing Formatting Agent
+2025-09-01 13:18:10,011 - DailyMarketDigest - INFO - execute_workflow:144 - Step 4: Executing Translation Agent
+2025-09-01 13:18:25,648 - DailyMarketDigest - INFO - execute_workflow:152 - Step 5: Executing Send Agent
+2025-09-01 13:18:35,309 - DailyMarketDigest - INFO - execute_workflow:169 - Workflow completed successfully in 84.45 seconds
+2025-09-01 13:19:57,700 - DailyMarketDigest - INFO - _validate_environment:59 - Validating environment setup...
+2025-09-01 13:19:57,701 - DailyMarketDigest - INFO - _validate_environment:69 - Environment validation successful
+2025-09-01 13:19:57,702 - DailyMarketDigest - INFO - _initialize_agents:84 - Initializing CrewAI agents...
+2025-09-01 13:19:57,754 - DailyMarketDigest - INFO - _initialize_agents:94 - All agents initialized successfully
+2025-09-01 13:19:57,755 - DailyMarketDigest - INFO - execute_workflow:117 - Starting daily market digest workflow
+2025-09-01 13:19:57,755 - DailyMarketDigest - INFO - execute_workflow:120 - Step 1: Executing Search Agent
+2025-09-01 13:20:49,166 - DailyMarketDigest - INFO - execute_workflow:128 - Step 2: Executing Summary Agent
+2025-09-01 13:20:54,953 - DailyMarketDigest - INFO - execute_workflow:136 - Step 3: Executing Formatting Agent
+2025-09-01 13:20:59,013 - DailyMarketDigest - INFO - execute_workflow:144 - Step 4: Executing Translation Agent
+2025-09-01 13:21:15,560 - DailyMarketDigest - INFO - execute_workflow:152 - Step 5: Executing Send Agent
+2025-09-01 13:21:27,134 - DailyMarketDigest - INFO - execute_workflow:169 - Workflow completed successfully in 89.38 seconds
+2025-09-01 13:24:37,051 - DailyMarketDigest - INFO - _validate_environment:59 - Validating environment setup...
+2025-09-01 13:24:37,051 - DailyMarketDigest - INFO - _validate_environment:69 - Environment validation successful
+2025-09-01 13:24:37,052 - DailyMarketDigest - INFO - _initialize_agents:84 - Initializing CrewAI agents...
+2025-09-01 13:24:37,075 - DailyMarketDigest - INFO - _initialize_agents:94 - All agents initialized successfully
+2025-09-01 13:24:37,075 - DailyMarketDigest - INFO - execute_workflow:117 - Starting daily market digest workflow
+2025-09-01 13:24:37,076 - DailyMarketDigest - INFO - execute_workflow:120 - Step 1: Executing Search Agent
+2025-09-01 13:25:29,969 - DailyMarketDigest - INFO - execute_workflow:128 - Step 2: Executing Summary Agent
+2025-09-01 13:25:35,901 - DailyMarketDigest - INFO - execute_workflow:136 - Step 3: Executing Formatting Agent
+2025-09-01 13:25:39,021 - DailyMarketDigest - INFO - execute_workflow:144 - Step 4: Executing Translation Agent
+2025-09-01 13:25:56,881 - DailyMarketDigest - INFO - execute_workflow:152 - Step 5: Executing Send Agent
+2025-09-01 13:26:07,975 - DailyMarketDigest - INFO - execute_workflow:169 - Workflow completed successfully in 90.90 seconds
+2025-09-01 13:27:51,807 - DailyMarketDigest - INFO - _validate_environment:59 - Validating environment setup...
+2025-09-01 13:27:51,808 - DailyMarketDigest - INFO - _validate_environment:69 - Environment validation successful
+2025-09-01 13:27:51,809 - DailyMarketDigest - INFO - _initialize_agents:84 - Initializing CrewAI agents...
+2025-09-01 13:27:51,873 - DailyMarketDigest - INFO - _initialize_agents:94 - All agents initialized successfully
+2025-09-01 13:27:51,874 - DailyMarketDigest - INFO - execute_workflow:117 - Starting daily market digest workflow
+2025-09-01 13:27:51,875 - DailyMarketDigest - INFO - execute_workflow:120 - Step 1: Executing Search Agent
+2025-09-01 13:28:43,932 - DailyMarketDigest - INFO - execute_workflow:128 - Step 2: Executing Summary Agent
+2025-09-01 13:28:48,408 - DailyMarketDigest - INFO - execute_workflow:136 - Step 3: Executing Formatting Agent
+2025-09-01 13:28:51,771 - DailyMarketDigest - INFO - execute_workflow:144 - Step 4: Executing Translation Agent
+2025-09-01 13:29:07,709 - DailyMarketDigest - INFO - execute_workflow:152 - Step 5: Executing Send Agent
+2025-09-01 13:29:19,365 - DailyMarketDigest - INFO - execute_workflow:175 - Workflow completed successfully in 87.49 seconds
+2025-09-01 13:34:32,184 - DailyMarketDigest - INFO - _validate_environment:59 - Validating environment setup...
+2025-09-01 13:34:32,185 - DailyMarketDigest - INFO - _validate_environment:69 - Environment validation successful
+2025-09-01 13:34:32,185 - DailyMarketDigest - INFO - _initialize_agents:84 - Initializing CrewAI agents...
+2025-09-01 13:34:32,205 - DailyMarketDigest - INFO - _initialize_agents:94 - All agents initialized successfully
+2025-09-01 13:34:32,206 - DailyMarketDigest - INFO - execute_workflow:117 - Starting daily market digest workflow
+2025-09-01 13:34:32,206 - DailyMarketDigest - INFO - execute_workflow:120 - Step 1: Executing Search Agent
+2025-09-01 13:35:24,176 - DailyMarketDigest - INFO - execute_workflow:128 - Step 2: Executing Summary Agent
+2025-09-01 13:35:30,090 - DailyMarketDigest - INFO - execute_workflow:136 - Step 3: Executing Formatting Agent
+2025-09-01 13:35:34,193 - DailyMarketDigest - INFO - execute_workflow:144 - Step 4: Executing Translation Agent
+2025-09-01 13:35:51,423 - DailyMarketDigest - INFO - execute_workflow:152 - Step 5: Executing Send Agent
+2025-09-01 13:36:03,844 - DailyMarketDigest - INFO - execute_workflow:175 - Workflow completed successfully in 91.64 seconds
+2025-09-01 13:42:03,779 - DailyMarketDigest - INFO - _validate_environment:59 - Validating environment setup...
+2025-09-01 13:42:03,784 - DailyMarketDigest - INFO - _validate_environment:69 - Environment validation successful
+2025-09-01 13:42:03,785 - DailyMarketDigest - INFO - _initialize_agents:84 - Initializing CrewAI agents...
+2025-09-01 13:42:03,939 - DailyMarketDigest - INFO - _initialize_agents:94 - All agents initialized successfully
+2025-09-01 13:42:03,940 - DailyMarketDigest - INFO - execute_workflow:117 - Starting daily market digest workflow
+2025-09-01 13:42:03,940 - DailyMarketDigest - INFO - execute_workflow:120 - Step 1: Executing Search Agent
+2025-09-01 13:42:54,948 - DailyMarketDigest - INFO - execute_workflow:128 - Step 2: Executing Summary Agent
+2025-09-01 13:43:00,076 - DailyMarketDigest - INFO - execute_workflow:136 - Step 3: Executing Formatting Agent
+2025-09-01 13:43:03,563 - DailyMarketDigest - INFO - execute_workflow:144 - Step 4: Executing Translation Agent
+2025-09-01 13:43:15,274 - DailyMarketDigest - INFO - execute_workflow:152 - Step 5: Executing Send Agent
+2025-09-01 13:43:24,618 - DailyMarketDigest - INFO - execute_workflow:175 - Workflow completed successfully in 80.68 seconds
+2025-09-01 13:46:04,626 - DailyMarketDigest - INFO - _validate_environment:59 - Validating environment setup...
+2025-09-01 13:46:04,627 - DailyMarketDigest - INFO - _validate_environment:69 - Environment validation successful
+2025-09-01 13:46:04,627 - DailyMarketDigest - INFO - _initialize_agents:84 - Initializing CrewAI agents...
+2025-09-01 13:46:04,679 - DailyMarketDigest - INFO - _initialize_agents:94 - All agents initialized successfully
+2025-09-01 13:46:04,679 - DailyMarketDigest - INFO - execute_workflow:117 - Starting daily market digest workflow
+2025-09-01 13:46:04,680 - DailyMarketDigest - INFO - execute_workflow:120 - Step 1: Executing Search Agent
+2025-09-01 13:46:55,956 - DailyMarketDigest - INFO - execute_workflow:128 - Step 2: Executing Summary Agent
+2025-09-01 13:47:01,804 - DailyMarketDigest - INFO - execute_workflow:136 - Step 3: Executing Formatting Agent
+2025-09-01 13:47:04,968 - DailyMarketDigest - INFO - execute_workflow:144 - Step 4: Executing Translation Agent
+2025-09-01 13:47:15,527 - DailyMarketDigest - INFO - execute_workflow:152 - Step 5: Executing Send Agent
+2025-09-01 13:47:25,227 - DailyMarketDigest - INFO - execute_workflow:175 - Workflow completed successfully in 80.55 seconds
+2025-09-01 14:06:24,277 - DailyMarketDigest - INFO - _validate_environment:59 - Validating environment setup...
+2025-09-01 14:06:24,279 - DailyMarketDigest - INFO - _validate_environment:69 - Environment validation successful
+2025-09-01 14:06:24,285 - DailyMarketDigest - INFO - _initialize_agents:84 - Initializing CrewAI agents...
+2025-09-01 14:06:24,331 - DailyMarketDigest - INFO - _initialize_agents:94 - All agents initialized successfully
+2025-09-01 14:06:24,333 - DailyMarketDigest - INFO - execute_workflow:117 - Starting daily market digest workflow
+2025-09-01 14:06:24,335 - DailyMarketDigest - INFO - execute_workflow:120 - Step 1: Executing Search Agent
+2025-09-01 14:07:13,461 - DailyMarketDigest - INFO - execute_workflow:128 - Step 2: Executing Summary Agent
+2025-09-01 14:07:18,634 - DailyMarketDigest - INFO - execute_workflow:136 - Step 3: Executing Formatting Agent
+2025-09-01 14:07:21,942 - DailyMarketDigest - INFO - execute_workflow:144 - Step 4: Executing Translation Agent
+2025-09-01 14:07:33,933 - DailyMarketDigest - INFO - execute_workflow:152 - Step 5: Executing Send Agent
+2025-09-01 14:07:43,614 - DailyMarketDigest - INFO - execute_workflow:175 - Workflow completed successfully in 79.28 seconds
+2025-09-01 14:11:53,394 - DailyMarketDigest - INFO - _validate_environment:59 - Validating environment setup...
+2025-09-01 14:11:53,396 - DailyMarketDigest - INFO - _validate_environment:69 - Environment validation successful
+2025-09-01 14:11:53,397 - DailyMarketDigest - INFO - _initialize_agents:84 - Initializing CrewAI agents...
+2025-09-01 14:11:53,478 - DailyMarketDigest - INFO - _initialize_agents:94 - All agents initialized successfully
+2025-09-01 14:11:53,491 - DailyMarketDigest - INFO - execute_workflow:117 - Starting daily market digest workflow
+2025-09-01 14:11:53,492 - DailyMarketDigest - INFO - execute_workflow:120 - Step 1: Executing Search Agent
+2025-09-01 14:12:41,937 - DailyMarketDigest - INFO - execute_workflow:128 - Step 2: Executing Summary Agent
+2025-09-01 14:12:46,174 - DailyMarketDigest - INFO - execute_workflow:136 - Step 3: Executing Formatting Agent
+2025-09-01 14:12:49,766 - DailyMarketDigest - INFO - execute_workflow:144 - Step 4: Executing Translation Agent
+2025-09-01 14:13:02,665 - DailyMarketDigest - INFO - execute_workflow:152 - Step 5: Executing Send Agent
+2025-09-01 14:13:12,138 - DailyMarketDigest - INFO - execute_workflow:175 - Workflow completed successfully in 78.65 seconds
+2025-09-01 14:19:22,908 - DailyMarketDigest - INFO - _validate_environment:59 - Validating environment setup...
+2025-09-01 14:19:22,909 - DailyMarketDigest - INFO - _validate_environment:69 - Environment validation successful
+2025-09-01 14:19:22,909 - DailyMarketDigest - INFO - _initialize_agents:84 - Initializing CrewAI agents...
+2025-09-01 14:19:22,960 - DailyMarketDigest - INFO - _initialize_agents:94 - All agents initialized successfully
+2025-09-01 14:19:22,968 - DailyMarketDigest - INFO - execute_workflow:117 - Starting daily market digest workflow
+2025-09-01 14:19:22,969 - DailyMarketDigest - INFO - execute_workflow:120 - Step 1: Executing Search Agent
+2025-09-01 14:20:10,765 - DailyMarketDigest - INFO - execute_workflow:128 - Step 2: Executing Summary Agent
+2025-09-01 14:20:16,816 - DailyMarketDigest - INFO - execute_workflow:136 - Step 3: Executing Formatting Agent
+2025-09-01 14:20:20,215 - DailyMarketDigest - INFO - execute_workflow:144 - Step 4: Executing Translation Agent
+2025-09-01 14:20:33,506 - DailyMarketDigest - INFO - execute_workflow:152 - Step 5: Executing Send Agent
+2025-09-01 14:20:42,937 - DailyMarketDigest - INFO - execute_workflow:175 - Workflow completed successfully in 79.97 seconds
+2025-09-01 14:22:55,311 - DailyMarketDigest - INFO - _validate_environment:59 - Validating environment setup...
+2025-09-01 14:22:55,312 - DailyMarketDigest - INFO - _validate_environment:69 - Environment validation successful
+2025-09-01 14:22:55,312 - DailyMarketDigest - INFO - _initialize_agents:84 - Initializing CrewAI agents...
+2025-09-01 14:22:55,361 - DailyMarketDigest - INFO - _initialize_agents:94 - All agents initialized successfully
+2025-09-01 14:22:55,361 - DailyMarketDigest - INFO - execute_workflow:117 - Starting daily market digest workflow
+2025-09-01 14:22:55,373 - DailyMarketDigest - INFO - execute_workflow:120 - Step 1: Executing Search Agent
+2025-09-01 14:23:05,187 - DailyMarketDigest - INFO - execute_workflow:128 - Step 2: Executing Summary Agent
+2025-09-01 14:23:09,631 - DailyMarketDigest - INFO - execute_workflow:136 - Step 3: Executing Formatting Agent
+2025-09-01 14:23:12,065 - DailyMarketDigest - INFO - execute_workflow:144 - Step 4: Executing Translation Agent
+2025-09-01 14:23:29,511 - DailyMarketDigest - INFO - execute_workflow:152 - Step 5: Executing Send Agent
+2025-09-01 14:23:38,653 - DailyMarketDigest - INFO - execute_workflow:175 - Workflow completed successfully in 43.29 seconds
+2025-09-01 15:15:26,085 - DailyMarketDigest - INFO - _validate_environment:59 - Validating environment setup...
+2025-09-01 15:15:26,115 - DailyMarketDigest - INFO - _validate_environment:69 - Environment validation successful
+2025-09-01 15:15:26,116 - DailyMarketDigest - INFO - _initialize_agents:84 - Initializing CrewAI agents...
+2025-09-01 15:15:26,214 - DailyMarketDigest - INFO - _initialize_agents:94 - All agents initialized successfully
+2025-09-01 15:15:26,247 - DailyMarketDigest - INFO - execute_workflow:117 - Starting daily market digest workflow
+2025-09-01 15:15:26,265 - DailyMarketDigest - INFO - execute_workflow:120 - Step 1: Executing Search Agent
+2025-09-01 15:15:34,811 - DailyMarketDigest - INFO - execute_workflow:128 - Step 2: Executing Summary Agent
+2025-09-01 15:15:45,659 - DailyMarketDigest - INFO - execute_workflow:136 - Step 3: Executing Formatting Agent
+2025-09-01 15:15:55,616 - DailyMarketDigest - INFO - execute_workflow:144 - Step 4: Executing Translation Agent
+2025-09-01 15:16:15,672 - DailyMarketDigest - INFO - execute_workflow:152 - Step 5: Executing Send Agent
+2025-09-01 15:16:24,101 - DailyMarketDigest - INFO - execute_workflow:175 - Workflow completed successfully in 57.85 seconds
+2025-09-01 15:31:54,012 - DailyMarketDigest - INFO - _validate_environment:59 - Validating environment setup...
+2025-09-01 15:31:54,013 - DailyMarketDigest - INFO - _validate_environment:69 - Environment validation successful
+2025-09-01 15:31:54,013 - DailyMarketDigest - INFO - _initialize_agents:84 - Initializing CrewAI agents...
+2025-09-01 15:31:54,038 - DailyMarketDigest - INFO - _initialize_agents:94 - All agents initialized successfully
+2025-09-01 15:31:54,038 - DailyMarketDigest - INFO - execute_workflow:117 - Starting daily market digest workflow
+2025-09-01 15:31:54,038 - DailyMarketDigest - INFO - execute_workflow:120 - Step 1: Executing Search Agent
+2025-09-01 15:32:01,919 - DailyMarketDigest - INFO - execute_workflow:128 - Step 2: Executing Summary Agent
+2025-09-01 15:32:12,946 - DailyMarketDigest - INFO - execute_workflow:136 - Step 3: Executing Formatting Agent
+2025-09-01 15:32:23,041 - DailyMarketDigest - INFO - execute_workflow:144 - Step 4: Executing Translation Agent
+2025-09-01 15:32:43,125 - DailyMarketDigest - INFO - execute_workflow:152 - Step 5: Executing Send Agent
+2025-09-01 15:32:51,620 - DailyMarketDigest - INFO - execute_workflow:175 - Workflow completed successfully in 57.58 seconds

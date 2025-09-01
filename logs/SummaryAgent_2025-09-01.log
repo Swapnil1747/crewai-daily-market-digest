@@ -1,0 +1,56 @@
+2025-09-01 13:15:04,173 - SummaryAgent - INFO - log_info:97 - Starting market summary generation
+2025-09-01 13:15:04,173 - SummaryAgent - INFO - log_info:97 - Generating market summary from news data
+2025-09-01 13:15:10,106 - SummaryAgent - INFO - log_info:97 - Generated summary with 2201 characters
+2025-09-01 13:15:10,110 - SummaryAgent - INFO - log_info:97 - Summary generated successfully. Word count: 319
+2025-09-01 13:18:02,060 - SummaryAgent - INFO - log_info:97 - Starting market summary generation
+2025-09-01 13:18:02,063 - SummaryAgent - INFO - log_info:97 - Generating market summary from news data
+2025-09-01 13:18:06,621 - SummaryAgent - INFO - log_info:97 - Generated summary with 2154 characters
+2025-09-01 13:18:06,622 - SummaryAgent - INFO - log_info:97 - Summary generated successfully. Word count: 287
+2025-09-01 13:20:49,166 - SummaryAgent - INFO - log_info:97 - Starting market summary generation
+2025-09-01 13:20:49,167 - SummaryAgent - INFO - log_info:97 - Generating market summary from news data
+2025-09-01 13:20:54,948 - SummaryAgent - INFO - log_info:97 - Generated summary with 2072 characters
+2025-09-01 13:20:54,949 - SummaryAgent - INFO - log_info:97 - Summary generated successfully. Word count: 298
+2025-09-01 13:25:29,973 - SummaryAgent - INFO - log_info:97 - Starting market summary generation
+2025-09-01 13:25:29,975 - SummaryAgent - INFO - log_info:97 - Generating market summary from news data
+2025-09-01 13:25:35,899 - SummaryAgent - INFO - log_info:97 - Generated summary with 2227 characters
+2025-09-01 13:25:35,900 - SummaryAgent - INFO - log_info:97 - Summary generated successfully. Word count: 327
+2025-09-01 13:28:43,932 - SummaryAgent - INFO - log_info:97 - Starting market summary generation
+2025-09-01 13:28:43,933 - SummaryAgent - INFO - log_info:97 - Generating market summary from news data
+2025-09-01 13:28:48,406 - SummaryAgent - INFO - log_info:97 - Generated summary with 1974 characters
+2025-09-01 13:28:48,407 - SummaryAgent - INFO - log_info:97 - Summary generated successfully. Word count: 281
+2025-09-01 13:35:24,177 - SummaryAgent - INFO - log_info:97 - Starting market summary generation
+2025-09-01 13:35:24,178 - SummaryAgent - INFO - log_info:97 - Generating market summary from news data
+2025-09-01 13:35:30,089 - SummaryAgent - INFO - log_info:97 - Generated summary with 2199 characters
+2025-09-01 13:35:30,090 - SummaryAgent - INFO - log_info:97 - Summary generated successfully. Word count: 334
+2025-09-01 13:42:54,948 - SummaryAgent - INFO - log_info:97 - Starting market summary generation
+2025-09-01 13:42:54,967 - SummaryAgent - INFO - log_info:97 - Generating market summary from news data
+2025-09-01 13:43:00,065 - SummaryAgent - INFO - log_info:97 - Generated summary with 2313 characters
+2025-09-01 13:43:00,074 - SummaryAgent - INFO - log_info:97 - Summary generated successfully. Word count: 333
+2025-09-01 13:46:55,957 - SummaryAgent - INFO - log_info:97 - Starting market summary generation
+2025-09-01 13:46:55,966 - SummaryAgent - INFO - log_info:97 - Generating market summary from news data
+2025-09-01 13:47:01,798 - SummaryAgent - INFO - log_info:97 - Generated summary with 2115 characters
+2025-09-01 13:47:01,804 - SummaryAgent - INFO - log_info:97 - Summary generated successfully. Word count: 312
+2025-09-01 14:07:13,462 - SummaryAgent - INFO - log_info:97 - Starting market summary generation
+2025-09-01 14:07:13,478 - SummaryAgent - INFO - log_info:97 - Generating market summary from news data
+2025-09-01 14:07:18,632 - SummaryAgent - INFO - log_info:97 - Generated summary with 2175 characters
+2025-09-01 14:07:18,633 - SummaryAgent - INFO - log_info:97 - Summary generated successfully. Word count: 305
+2025-09-01 14:12:41,937 - SummaryAgent - INFO - log_info:97 - Starting market summary generation
+2025-09-01 14:12:41,938 - SummaryAgent - INFO - log_info:97 - Generating market summary from news data
+2025-09-01 14:12:46,171 - SummaryAgent - INFO - log_info:97 - Generated summary with 1911 characters
+2025-09-01 14:12:46,172 - SummaryAgent - INFO - log_info:97 - Summary generated successfully. Word count: 260
+2025-09-01 14:20:10,766 - SummaryAgent - INFO - log_info:97 - Starting market summary generation
+2025-09-01 14:20:10,777 - SummaryAgent - INFO - log_info:97 - Generating market summary from news data
+2025-09-01 14:20:16,814 - SummaryAgent - INFO - log_info:97 - Generated summary with 2421 characters
+2025-09-01 14:20:16,816 - SummaryAgent - INFO - log_info:97 - Summary generated successfully. Word count: 346
+2025-09-01 14:23:05,188 - SummaryAgent - INFO - log_info:97 - Starting market summary generation
+2025-09-01 14:23:05,188 - SummaryAgent - INFO - log_info:97 - Generating market summary from news data
+2025-09-01 14:23:09,629 - SummaryAgent - INFO - log_info:97 - Generated summary with 1363 characters
+2025-09-01 14:23:09,630 - SummaryAgent - INFO - log_info:97 - Summary generated successfully. Word count: 201
+2025-09-01 15:15:34,811 - SummaryAgent - INFO - log_info:97 - Starting market summary generation
+2025-09-01 15:15:34,823 - SummaryAgent - INFO - log_info:97 - Generating market summary from news data
+2025-09-01 15:15:45,656 - SummaryAgent - ERROR - log_error:105 - Error generating market summary: RetryError[<Future at 0x2afdd0bfe20 state=finished raised RateLimitError>]
+2025-09-01 15:15:45,658 - SummaryAgent - INFO - log_info:97 - Summary generated successfully. Word count: 19
+2025-09-01 15:32:01,920 - SummaryAgent - INFO - log_info:97 - Starting market summary generation
+2025-09-01 15:32:01,927 - SummaryAgent - INFO - log_info:97 - Generating market summary from news data
+2025-09-01 15:32:12,944 - SummaryAgent - ERROR - log_error:105 - Error generating market summary: RetryError[<Future at 0x1b171c93cd0 state=finished raised RateLimitError>]
+2025-09-01 15:32:12,945 - SummaryAgent - INFO - log_info:97 - Summary generated successfully. Word count: 19

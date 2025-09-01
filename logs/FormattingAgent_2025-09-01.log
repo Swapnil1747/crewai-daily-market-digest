@@ -1,0 +1,56 @@
+2025-09-01 13:15:10,113 - FormattingAgent - INFO - log_info:97 - Starting summary formatting
+2025-09-01 13:15:10,117 - FormattingAgent - INFO - log_info:97 - Adding charts and formatting to summary
+2025-09-01 13:15:13,367 - FormattingAgent - INFO - log_info:97 - Successfully formatted summary with charts
+2025-09-01 13:15:13,369 - FormattingAgent - INFO - log_info:97 - Formatting completed successfully. Added 2 charts
+2025-09-01 13:18:06,623 - FormattingAgent - INFO - log_info:97 - Starting summary formatting
+2025-09-01 13:18:06,623 - FormattingAgent - INFO - log_info:97 - Adding charts and formatting to summary
+2025-09-01 13:18:10,005 - FormattingAgent - INFO - log_info:97 - Successfully formatted summary with charts
+2025-09-01 13:18:10,007 - FormattingAgent - INFO - log_info:97 - Formatting completed successfully. Added 2 charts
+2025-09-01 13:20:54,958 - FormattingAgent - INFO - log_info:97 - Starting summary formatting
+2025-09-01 13:20:54,959 - FormattingAgent - INFO - log_info:97 - Adding charts and formatting to summary
+2025-09-01 13:20:59,010 - FormattingAgent - INFO - log_info:97 - Successfully formatted summary with charts
+2025-09-01 13:20:59,012 - FormattingAgent - INFO - log_info:97 - Formatting completed successfully. Added 2 charts
+2025-09-01 13:25:35,902 - FormattingAgent - INFO - log_info:97 - Starting summary formatting
+2025-09-01 13:25:35,903 - FormattingAgent - INFO - log_info:97 - Adding charts and formatting to summary
+2025-09-01 13:25:39,011 - FormattingAgent - INFO - log_info:97 - Successfully formatted summary with charts
+2025-09-01 13:25:39,020 - FormattingAgent - INFO - log_info:97 - Formatting completed successfully. Added 2 charts
+2025-09-01 13:28:48,411 - FormattingAgent - INFO - log_info:97 - Starting summary formatting
+2025-09-01 13:28:48,413 - FormattingAgent - INFO - log_info:97 - Adding charts and formatting to summary
+2025-09-01 13:28:51,765 - FormattingAgent - INFO - log_info:97 - Successfully formatted summary with charts
+2025-09-01 13:28:51,768 - FormattingAgent - INFO - log_info:97 - Formatting completed successfully. Added 2 charts
+2025-09-01 13:35:30,090 - FormattingAgent - INFO - log_info:97 - Starting summary formatting
+2025-09-01 13:35:30,091 - FormattingAgent - INFO - log_info:97 - Adding charts and formatting to summary
+2025-09-01 13:35:34,192 - FormattingAgent - INFO - log_info:97 - Successfully formatted summary with charts
+2025-09-01 13:35:34,192 - FormattingAgent - INFO - log_info:97 - Formatting completed successfully. Added 2 charts
+2025-09-01 13:43:00,077 - FormattingAgent - INFO - log_info:97 - Starting summary formatting
+2025-09-01 13:43:00,077 - FormattingAgent - INFO - log_info:97 - Adding charts and formatting to summary
+2025-09-01 13:43:03,559 - FormattingAgent - INFO - log_info:97 - Successfully formatted summary with charts
+2025-09-01 13:43:03,563 - FormattingAgent - INFO - log_info:97 - Formatting completed successfully. Added 2 charts
+2025-09-01 13:47:01,805 - FormattingAgent - INFO - log_info:97 - Starting summary formatting
+2025-09-01 13:47:01,806 - FormattingAgent - INFO - log_info:97 - Adding charts and formatting to summary
+2025-09-01 13:47:04,953 - FormattingAgent - INFO - log_info:97 - Successfully formatted summary with charts
+2025-09-01 13:47:04,963 - FormattingAgent - INFO - log_info:97 - Formatting completed successfully. Added 2 charts
+2025-09-01 14:07:18,635 - FormattingAgent - INFO - log_info:97 - Starting summary formatting
+2025-09-01 14:07:18,636 - FormattingAgent - INFO - log_info:97 - Adding charts and formatting to summary
+2025-09-01 14:07:21,940 - FormattingAgent - INFO - log_info:97 - Successfully formatted summary with charts
+2025-09-01 14:07:21,941 - FormattingAgent - INFO - log_info:97 - Formatting completed successfully. Added 2 charts
+2025-09-01 14:12:46,181 - FormattingAgent - INFO - log_info:97 - Starting summary formatting
+2025-09-01 14:12:46,183 - FormattingAgent - INFO - log_info:97 - Adding charts and formatting to summary
+2025-09-01 14:12:49,757 - FormattingAgent - INFO - log_info:97 - Successfully formatted summary with charts
+2025-09-01 14:12:49,765 - FormattingAgent - INFO - log_info:97 - Formatting completed successfully. Added 2 charts
+2025-09-01 14:20:16,817 - FormattingAgent - INFO - log_info:97 - Starting summary formatting
+2025-09-01 14:20:16,818 - FormattingAgent - INFO - log_info:97 - Adding charts and formatting to summary
+2025-09-01 14:20:20,212 - FormattingAgent - INFO - log_info:97 - Successfully formatted summary with charts
+2025-09-01 14:20:20,214 - FormattingAgent - INFO - log_info:97 - Formatting completed successfully. Added 2 charts
+2025-09-01 14:23:09,631 - FormattingAgent - INFO - log_info:97 - Starting summary formatting
+2025-09-01 14:23:09,632 - FormattingAgent - INFO - log_info:97 - Adding charts and formatting to summary
+2025-09-01 14:23:12,061 - FormattingAgent - INFO - log_info:97 - Successfully formatted summary with charts
+2025-09-01 14:23:12,065 - FormattingAgent - INFO - log_info:97 - Formatting completed successfully. Added 2 charts
+2025-09-01 15:15:45,659 - FormattingAgent - INFO - log_info:97 - Starting summary formatting
+2025-09-01 15:15:45,660 - FormattingAgent - INFO - log_info:97 - Adding charts and formatting to summary
+2025-09-01 15:15:55,598 - FormattingAgent - ERROR - log_error:105 - Error formatting summary: RetryError[<Future at 0x2afdd14ffd0 state=finished raised RateLimitError>]
+2025-09-01 15:15:55,615 - FormattingAgent - INFO - log_info:97 - Formatting completed successfully. Added 0 charts
+2025-09-01 15:32:12,947 - FormattingAgent - INFO - log_info:97 - Starting summary formatting
+2025-09-01 15:32:12,971 - FormattingAgent - INFO - log_info:97 - Adding charts and formatting to summary
+2025-09-01 15:32:23,039 - FormattingAgent - ERROR - log_error:105 - Error formatting summary: RetryError[<Future at 0x1b171d1feb0 state=finished raised RateLimitError>]
+2025-09-01 15:32:23,041 - FormattingAgent - INFO - log_info:97 - Formatting completed successfully. Added 0 charts

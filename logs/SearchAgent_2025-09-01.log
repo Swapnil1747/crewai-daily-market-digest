@@ -1,0 +1,56 @@
+2025-09-01 13:14:13,014 - SearchAgent - INFO - log_info:97 - Starting financial news search (direct API)
+2025-09-01 13:14:13,018 - SearchAgent - INFO - log_info:97 - Searching for financial news with query: latest US financial market news
+2025-09-01 13:15:04,171 - SearchAgent - WARNING - log_warning:101 - No news results found
+2025-09-01 13:15:04,172 - SearchAgent - INFO - log_info:97 - Search completed successfully. Found 0 articles
+2025-09-01 13:17:10,863 - SearchAgent - INFO - log_info:97 - Starting financial news search (direct API)
+2025-09-01 13:17:10,863 - SearchAgent - INFO - log_info:97 - Searching for financial news with query: latest US financial market news
+2025-09-01 13:18:02,059 - SearchAgent - WARNING - log_warning:101 - No news results found
+2025-09-01 13:18:02,059 - SearchAgent - INFO - log_info:97 - Search completed successfully. Found 0 articles
+2025-09-01 13:19:57,756 - SearchAgent - INFO - log_info:97 - Starting financial news search (direct API)
+2025-09-01 13:19:57,757 - SearchAgent - INFO - log_info:97 - Searching for financial news with query: latest US financial market news
+2025-09-01 13:20:49,165 - SearchAgent - WARNING - log_warning:101 - No news results found
+2025-09-01 13:20:49,166 - SearchAgent - INFO - log_info:97 - Search completed successfully. Found 0 articles
+2025-09-01 13:24:37,076 - SearchAgent - INFO - log_info:97 - Starting financial news search (direct API)
+2025-09-01 13:24:37,076 - SearchAgent - INFO - log_info:97 - Searching for financial news with query: latest US financial market news
+2025-09-01 13:25:29,756 - SearchAgent - WARNING - log_warning:101 - No news results found
+2025-09-01 13:25:29,900 - SearchAgent - INFO - log_info:97 - Search completed successfully. Found 0 articles
+2025-09-01 13:27:51,875 - SearchAgent - INFO - log_info:97 - Starting financial news search (direct API)
+2025-09-01 13:27:51,877 - SearchAgent - INFO - log_info:97 - Searching for financial news with query: latest US financial market news
+2025-09-01 13:28:43,931 - SearchAgent - WARNING - log_warning:101 - No news results found
+2025-09-01 13:28:43,931 - SearchAgent - INFO - log_info:97 - Search completed successfully. Found 0 articles
+2025-09-01 13:34:32,206 - SearchAgent - INFO - log_info:97 - Starting financial news search (direct API)
+2025-09-01 13:34:32,207 - SearchAgent - INFO - log_info:97 - Searching for financial news with query: latest US financial market news
+2025-09-01 13:35:24,175 - SearchAgent - WARNING - log_warning:101 - No news results found
+2025-09-01 13:35:24,176 - SearchAgent - INFO - log_info:97 - Search completed successfully. Found 0 articles
+2025-09-01 13:42:03,945 - SearchAgent - INFO - log_info:97 - Starting financial news search (direct API)
+2025-09-01 13:42:03,952 - SearchAgent - INFO - log_info:97 - Searching for financial news with query: latest US financial market news
+2025-09-01 13:42:54,947 - SearchAgent - WARNING - log_warning:101 - No news results found
+2025-09-01 13:42:54,947 - SearchAgent - INFO - log_info:97 - Search completed successfully. Found 0 articles
+2025-09-01 13:46:04,680 - SearchAgent - INFO - log_info:97 - Starting financial news search (direct API)
+2025-09-01 13:46:04,681 - SearchAgent - INFO - log_info:97 - Searching for financial news with query: latest US financial market news
+2025-09-01 13:46:55,954 - SearchAgent - WARNING - log_warning:101 - No news results found
+2025-09-01 13:46:55,955 - SearchAgent - INFO - log_info:97 - Search completed successfully. Found 0 articles
+2025-09-01 14:06:24,336 - SearchAgent - INFO - log_info:97 - Starting financial news search (direct API)
+2025-09-01 14:06:24,341 - SearchAgent - INFO - log_info:97 - Searching for financial news with query: latest US financial market news
+2025-09-01 14:07:13,460 - SearchAgent - WARNING - log_warning:101 - No news results found
+2025-09-01 14:07:13,461 - SearchAgent - INFO - log_info:97 - Search completed successfully. Found 0 articles
+2025-09-01 14:11:53,492 - SearchAgent - INFO - log_info:97 - Starting financial news search (direct API)
+2025-09-01 14:11:53,494 - SearchAgent - INFO - log_info:97 - Searching for financial news with query: latest US financial market news
+2025-09-01 14:12:41,935 - SearchAgent - WARNING - log_warning:101 - No news results found
+2025-09-01 14:12:41,936 - SearchAgent - INFO - log_info:97 - Search completed successfully. Found 0 articles
+2025-09-01 14:19:22,969 - SearchAgent - INFO - log_info:97 - Starting financial news search (direct API)
+2025-09-01 14:19:22,971 - SearchAgent - INFO - log_info:97 - Searching for financial news with query: latest US financial market news
+2025-09-01 14:20:10,763 - SearchAgent - WARNING - log_warning:101 - No news results found
+2025-09-01 14:20:10,764 - SearchAgent - INFO - log_info:97 - Search completed successfully. Found 0 articles
+2025-09-01 14:22:55,374 - SearchAgent - INFO - log_info:97 - Starting financial news search (direct API)
+2025-09-01 14:22:55,374 - SearchAgent - INFO - log_info:97 - Searching for financial news with query: latest US financial market news
+2025-09-01 14:23:05,186 - SearchAgent - INFO - log_info:97 - Successfully formatted 15 news articles
+2025-09-01 14:23:05,187 - SearchAgent - INFO - log_info:97 - Search completed successfully. Found 15 articles
+2025-09-01 15:15:26,286 - SearchAgent - INFO - log_info:97 - Starting financial news search (direct API)
+2025-09-01 15:15:26,288 - SearchAgent - INFO - log_info:97 - Searching for financial news with query: latest US financial market news
+2025-09-01 15:15:34,810 - SearchAgent - INFO - log_info:97 - Successfully formatted 15 news articles
+2025-09-01 15:15:34,810 - SearchAgent - INFO - log_info:97 - Search completed successfully. Found 15 articles
+2025-09-01 15:31:54,039 - SearchAgent - INFO - log_info:97 - Starting financial news search (direct API)
+2025-09-01 15:31:54,040 - SearchAgent - INFO - log_info:97 - Searching for financial news with query: latest US financial market news
+2025-09-01 15:32:01,918 - SearchAgent - INFO - log_info:97 - Successfully formatted 15 news articles
+2025-09-01 15:32:01,919 - SearchAgent - INFO - log_info:97 - Search completed successfully. Found 15 articles

@@ -1,0 +1,130 @@
+2025-09-01 13:15:29,793 - SendAgent - INFO - log_info:97 - Starting Telegram distribution
+2025-09-01 13:15:29,793 - SendAgent - INFO - log_info:97 - Sending content to Telegram in ar
+2025-09-01 13:15:34,426 - SendAgent - ERROR - log_error:105 - Failed to send ar summary: Failed to send ar summary to Telegram
+2025-09-01 13:15:36,447 - SendAgent - INFO - log_info:97 - Sending content to Telegram in hi
+2025-09-01 13:15:36,462 - SendAgent - ERROR - log_error:105 - Failed to send hi summary: Failed to send hi summary to Telegram
+2025-09-01 13:15:38,488 - SendAgent - INFO - log_info:97 - Sending content to Telegram in he
+2025-09-01 13:15:39,006 - SendAgent - ERROR - log_error:105 - Failed to send he summary: Failed to send he summary to Telegram
+2025-09-01 13:15:41,020 - SendAgent - INFO - log_info:97 - Sending content to Telegram in en
+2025-09-01 13:15:41,025 - SendAgent - ERROR - log_error:105 - Failed to send en summary: Failed to send en summary to Telegram
+2025-09-01 13:15:43,737 - SendAgent - INFO - log_info:97 - Distribution completed. Successfully sent 0/4 languages
+2025-09-01 13:18:25,648 - SendAgent - INFO - log_info:97 - Starting Telegram distribution
+2025-09-01 13:18:25,649 - SendAgent - INFO - log_info:97 - Sending content to Telegram in ar
+2025-09-01 13:18:26,213 - SendAgent - ERROR - log_error:105 - Failed to send ar summary: Failed to send ar summary to Telegram
+2025-09-01 13:18:28,222 - SendAgent - INFO - log_info:97 - Sending content to Telegram in hi
+2025-09-01 13:18:28,230 - SendAgent - ERROR - log_error:105 - Failed to send hi summary: Failed to send hi summary to Telegram
+2025-09-01 13:18:30,246 - SendAgent - INFO - log_info:97 - Sending content to Telegram in he
+2025-09-01 13:18:30,779 - SendAgent - ERROR - log_error:105 - Failed to send he summary: Failed to send he summary to Telegram
+2025-09-01 13:18:32,785 - SendAgent - INFO - log_info:97 - Sending content to Telegram in en
+2025-09-01 13:18:32,794 - SendAgent - ERROR - log_error:105 - Failed to send en summary: Failed to send en summary to Telegram
+2025-09-01 13:18:35,308 - SendAgent - INFO - log_info:97 - Distribution completed. Successfully sent 0/4 languages
+2025-09-01 13:21:15,563 - SendAgent - INFO - log_info:97 - Starting Telegram distribution
+2025-09-01 13:21:15,566 - SendAgent - INFO - log_info:97 - Sending content to Telegram in ar
+2025-09-01 13:21:16,317 - SendAgent - ERROR - log_error:105 - Failed to send ar summary: Failed to send ar summary to Telegram
+2025-09-01 13:21:18,364 - SendAgent - INFO - log_info:97 - Sending content to Telegram in hi
+2025-09-01 13:21:19,216 - SendAgent - ERROR - log_error:105 - Failed to send hi summary: Failed to send hi summary to Telegram
+2025-09-01 13:21:21,229 - SendAgent - INFO - log_info:97 - Sending content to Telegram in he
+2025-09-01 13:21:21,834 - SendAgent - ERROR - log_error:105 - Failed to send he summary: Failed to send he summary to Telegram
+2025-09-01 13:21:23,843 - SendAgent - INFO - log_info:97 - Sending content to Telegram in en
+2025-09-01 13:21:24,463 - SendAgent - ERROR - log_error:105 - Failed to send en summary: Failed to send en summary to Telegram
+2025-09-01 13:21:27,134 - SendAgent - INFO - log_info:97 - Distribution completed. Successfully sent 0/4 languages
+2025-09-01 13:25:56,881 - SendAgent - INFO - log_info:97 - Starting Telegram distribution
+2025-09-01 13:25:56,882 - SendAgent - INFO - log_info:97 - Sending content to Telegram in ar
+2025-09-01 13:25:57,461 - SendAgent - ERROR - log_error:105 - Failed to send ar summary: Failed to send ar summary to Telegram
+2025-09-01 13:25:59,472 - SendAgent - INFO - log_info:97 - Sending content to Telegram in hi
+2025-09-01 13:26:00,238 - SendAgent - ERROR - log_error:105 - Failed to send hi summary: Failed to send hi summary to Telegram
+2025-09-01 13:26:02,247 - SendAgent - INFO - log_info:97 - Sending content to Telegram in he
+2025-09-01 13:26:02,821 - SendAgent - ERROR - log_error:105 - Failed to send he summary: Failed to send he summary to Telegram
+2025-09-01 13:26:04,835 - SendAgent - INFO - log_info:97 - Sending content to Telegram in en
+2025-09-01 13:26:05,385 - SendAgent - ERROR - log_error:105 - Failed to send en summary: Failed to send en summary to Telegram
+2025-09-01 13:26:07,973 - SendAgent - INFO - log_info:97 - Distribution completed. Successfully sent 0/4 languages
+2025-09-01 13:29:07,709 - SendAgent - INFO - log_info:97 - Starting Telegram distribution
+2025-09-01 13:29:07,712 - SendAgent - INFO - log_info:97 - Sending content to Telegram in ar
+2025-09-01 13:29:08,422 - SendAgent - ERROR - log_error:105 - Failed to send ar summary: Failed to send ar summary to Telegram
+2025-09-01 13:29:10,426 - SendAgent - INFO - log_info:97 - Sending content to Telegram in hi
+2025-09-01 13:29:11,420 - SendAgent - ERROR - log_error:105 - Failed to send hi summary: Failed to send hi summary to Telegram
+2025-09-01 13:29:13,428 - SendAgent - INFO - log_info:97 - Sending content to Telegram in he
+2025-09-01 13:29:14,018 - SendAgent - ERROR - log_error:105 - Failed to send he summary: Failed to send he summary to Telegram
+2025-09-01 13:29:16,019 - SendAgent - INFO - log_info:97 - Sending content to Telegram in en
+2025-09-01 13:29:16,650 - SendAgent - ERROR - log_error:105 - Failed to send en summary: Failed to send en summary to Telegram
+2025-09-01 13:29:19,364 - SendAgent - INFO - log_info:97 - Distribution completed. Successfully sent 0/4 languages
+2025-09-01 13:35:51,423 - SendAgent - INFO - log_info:97 - Starting Telegram distribution
+2025-09-01 13:35:51,444 - SendAgent - INFO - log_info:97 - Sending content to Telegram in ar
+2025-09-01 13:35:52,270 - SendAgent - INFO - log_info:97 - Successfully sent ar summary
+2025-09-01 13:35:54,284 - SendAgent - INFO - log_info:97 - Sending content to Telegram in hi
+2025-09-01 13:35:55,337 - SendAgent - INFO - log_info:97 - Successfully sent hi summary
+2025-09-01 13:35:57,339 - SendAgent - INFO - log_info:97 - Sending content to Telegram in he
+2025-09-01 13:35:58,264 - SendAgent - INFO - log_info:97 - Successfully sent he summary
+2025-09-01 13:36:00,273 - SendAgent - INFO - log_info:97 - Sending content to Telegram in en
+2025-09-01 13:36:01,067 - SendAgent - INFO - log_info:97 - Successfully sent en summary
+2025-09-01 13:36:03,843 - SendAgent - INFO - log_info:97 - Distribution completed. Successfully sent 4/4 languages
+2025-09-01 13:43:15,275 - SendAgent - INFO - log_info:97 - Starting Telegram distribution
+2025-09-01 13:43:15,296 - SendAgent - INFO - log_info:97 - Sending content to Telegram in hi
+2025-09-01 13:43:16,254 - SendAgent - INFO - log_info:97 - Successfully sent hi summary
+2025-09-01 13:43:18,266 - SendAgent - INFO - log_info:97 - Sending content to Telegram in he
+2025-09-01 13:43:19,074 - SendAgent - INFO - log_info:97 - Successfully sent he summary
+2025-09-01 13:43:21,094 - SendAgent - INFO - log_info:97 - Sending content to Telegram in en
+2025-09-01 13:43:21,867 - SendAgent - INFO - log_info:97 - Successfully sent en summary
+2025-09-01 13:43:24,616 - SendAgent - INFO - log_info:97 - Distribution completed. Successfully sent 3/3 languages
+2025-09-01 13:47:15,531 - SendAgent - INFO - log_info:97 - Starting Telegram distribution
+2025-09-01 13:47:15,595 - SendAgent - INFO - log_info:97 - Sending content to Telegram in hi
+2025-09-01 13:47:16,725 - SendAgent - INFO - log_info:97 - Successfully sent hi summary
+2025-09-01 13:47:18,741 - SendAgent - INFO - log_info:97 - Sending content to Telegram in he
+2025-09-01 13:47:19,640 - SendAgent - INFO - log_info:97 - Successfully sent he summary
+2025-09-01 13:47:21,656 - SendAgent - INFO - log_info:97 - Sending content to Telegram in en
+2025-09-01 13:47:22,488 - SendAgent - INFO - log_info:97 - Successfully sent en summary
+2025-09-01 13:47:25,226 - SendAgent - INFO - log_info:97 - Distribution completed. Successfully sent 3/3 languages
+2025-09-01 14:07:33,933 - SendAgent - INFO - log_info:97 - Starting Telegram distribution
+2025-09-01 14:07:33,953 - SendAgent - INFO - log_info:97 - Sending content to Telegram in hi
+2025-09-01 14:07:35,339 - SendAgent - INFO - log_info:97 - Successfully sent hi summary
+2025-09-01 14:07:37,349 - SendAgent - INFO - log_info:97 - Sending content to Telegram in he
+2025-09-01 14:07:38,133 - SendAgent - INFO - log_info:97 - Successfully sent he summary
+2025-09-01 14:07:40,135 - SendAgent - INFO - log_info:97 - Sending content to Telegram in en
+2025-09-01 14:07:40,892 - SendAgent - INFO - log_info:97 - Successfully sent en summary
+2025-09-01 14:07:43,613 - SendAgent - INFO - log_info:97 - Distribution completed. Successfully sent 3/3 languages
+2025-09-01 14:13:02,665 - SendAgent - INFO - log_info:97 - Starting Telegram distribution
+2025-09-01 14:13:02,673 - SendAgent - INFO - log_info:97 - Sending content to Telegram in hi
+2025-09-01 14:13:03,675 - SendAgent - INFO - log_info:97 - Successfully sent hi summary
+2025-09-01 14:13:05,698 - SendAgent - INFO - log_info:97 - Sending content to Telegram in he
+2025-09-01 14:13:06,523 - SendAgent - INFO - log_info:97 - Successfully sent he summary
+2025-09-01 14:13:08,542 - SendAgent - INFO - log_info:97 - Sending content to Telegram in en
+2025-09-01 14:13:09,376 - SendAgent - INFO - log_info:97 - Successfully sent en summary
+2025-09-01 14:13:12,122 - SendAgent - INFO - log_info:97 - Distribution completed. Successfully sent 3/3 languages
+2025-09-01 14:20:33,506 - SendAgent - INFO - log_info:97 - Starting Telegram distribution
+2025-09-01 14:20:33,516 - SendAgent - INFO - log_info:97 - Sending content to Telegram in hi
+2025-09-01 14:20:34,517 - SendAgent - INFO - log_info:97 - Successfully sent hi summary
+2025-09-01 14:20:36,530 - SendAgent - INFO - log_info:97 - Sending content to Telegram in he
+2025-09-01 14:20:37,315 - SendAgent - INFO - log_info:97 - Successfully sent he summary
+2025-09-01 14:20:39,336 - SendAgent - INFO - log_info:97 - Sending content to Telegram in en
+2025-09-01 14:20:40,180 - SendAgent - INFO - log_info:97 - Successfully sent en summary
+2025-09-01 14:20:42,933 - SendAgent - INFO - log_info:97 - Distribution completed. Successfully sent 3/3 languages
+2025-09-01 14:23:29,512 - SendAgent - INFO - log_info:97 - Starting Telegram distribution
+2025-09-01 14:23:29,512 - SendAgent - INFO - log_info:97 - Sending content to Telegram in hi
+2025-09-01 14:23:30,256 - SendAgent - INFO - log_info:97 - Successfully sent hi summary
+2025-09-01 14:23:32,258 - SendAgent - INFO - log_info:97 - Sending content to Telegram in he
+2025-09-01 14:23:33,037 - SendAgent - INFO - log_info:97 - Successfully sent he summary
+2025-09-01 14:23:35,039 - SendAgent - INFO - log_info:97 - Sending content to Telegram in en
+2025-09-01 14:23:35,807 - SendAgent - INFO - log_info:97 - Successfully sent en summary
+2025-09-01 14:23:38,653 - SendAgent - INFO - log_info:97 - Distribution completed. Successfully sent 3/3 languages
+2025-09-01 15:16:15,673 - SendAgent - INFO - log_info:97 - Starting Telegram distribution
+2025-09-01 15:16:15,681 - SendAgent - INFO - log_info:97 - Sending content to Telegram in hi
+2025-09-01 15:16:16,208 - SendAgent - ERROR - log_error:105 - Error sending to Telegram: 400 Client Error: Bad Request for url: https://api.telegram.org/bot8496196939:AAGJf_cA2wg-INxsHp5I6d-Vu73A94GpuXE/sendMessage
+2025-09-01 15:16:16,211 - SendAgent - ERROR - log_error:105 - Failed to send hi summary: Error sending to Telegram: 400 Client Error: Bad Request for url: https://api.telegram.org/bot8496196939:AAGJf_cA2wg-INxsHp5I6d-Vu73A94GpuXE/sendMessage
+2025-09-01 15:16:18,217 - SendAgent - INFO - log_info:97 - Sending content to Telegram in he
+2025-09-01 15:16:18,728 - SendAgent - ERROR - log_error:105 - Error sending to Telegram: 400 Client Error: Bad Request for url: https://api.telegram.org/bot8496196939:AAGJf_cA2wg-INxsHp5I6d-Vu73A94GpuXE/sendMessage
+2025-09-01 15:16:18,733 - SendAgent - ERROR - log_error:105 - Failed to send he summary: Error sending to Telegram: 400 Client Error: Bad Request for url: https://api.telegram.org/bot8496196939:AAGJf_cA2wg-INxsHp5I6d-Vu73A94GpuXE/sendMessage
+2025-09-01 15:16:20,749 - SendAgent - INFO - log_info:97 - Sending content to Telegram in en
+2025-09-01 15:16:21,345 - SendAgent - ERROR - log_error:105 - Error sending to Telegram: 400 Client Error: Bad Request for url: https://api.telegram.org/bot8496196939:AAGJf_cA2wg-INxsHp5I6d-Vu73A94GpuXE/sendMessage
+2025-09-01 15:16:21,355 - SendAgent - ERROR - log_error:105 - Failed to send en summary: Error sending to Telegram: 400 Client Error: Bad Request for url: https://api.telegram.org/bot8496196939:AAGJf_cA2wg-INxsHp5I6d-Vu73A94GpuXE/sendMessage
+2025-09-01 15:16:24,100 - SendAgent - INFO - log_info:97 - Distribution completed. Successfully sent 0/3 languages
+2025-09-01 15:32:43,125 - SendAgent - INFO - log_info:97 - Starting Telegram distribution
+2025-09-01 15:32:43,145 - SendAgent - INFO - log_info:97 - Sending content to Telegram in hi
+2025-09-01 15:32:43,716 - SendAgent - ERROR - log_error:105 - Error sending to Telegram: 400 Client Error: Bad Request for url: https://api.telegram.org/bot8496196939:AAGJf_cA2wg-INxsHp5I6d-Vu73A94GpuXE/sendMessage
+2025-09-01 15:32:43,725 - SendAgent - ERROR - log_error:105 - Failed to send hi summary: Error sending to Telegram: 400 Client Error: Bad Request for url: https://api.telegram.org/bot8496196939:AAGJf_cA2wg-INxsHp5I6d-Vu73A94GpuXE/sendMessage
+2025-09-01 15:32:45,733 - SendAgent - INFO - log_info:97 - Sending content to Telegram in he
+2025-09-01 15:32:46,304 - SendAgent - ERROR - log_error:105 - Error sending to Telegram: 400 Client Error: Bad Request for url: https://api.telegram.org/bot8496196939:AAGJf_cA2wg-INxsHp5I6d-Vu73A94GpuXE/sendMessage
+2025-09-01 15:32:46,308 - SendAgent - ERROR - log_error:105 - Failed to send he summary: Error sending to Telegram: 400 Client Error: Bad Request for url: https://api.telegram.org/bot8496196939:AAGJf_cA2wg-INxsHp5I6d-Vu73A94GpuXE/sendMessage
+2025-09-01 15:32:48,322 - SendAgent - INFO - log_info:97 - Sending content to Telegram in en
+2025-09-01 15:32:48,872 - SendAgent - ERROR - log_error:105 - Error sending to Telegram: 400 Client Error: Bad Request for url: https://api.telegram.org/bot8496196939:AAGJf_cA2wg-INxsHp5I6d-Vu73A94GpuXE/sendMessage
+2025-09-01 15:32:48,875 - SendAgent - ERROR - log_error:105 - Failed to send en summary: Error sending to Telegram: 400 Client Error: Bad Request for url: https://api.telegram.org/bot8496196939:AAGJf_cA2wg-INxsHp5I6d-Vu73A94GpuXE/sendMessage
+2025-09-01 15:32:51,619 - SendAgent - INFO - log_info:97 - Distribution completed. Successfully sent 0/3 languages
